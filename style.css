@@ -1,0 +1,816 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #f8f3ee;
+  font-family: 'Inter', sans-serif;
+  color: #292525;
+}
+
+.mob {
+  display: none;
+}
+
+.shapka {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 32px 80px 31px;
+  background: #f8f3ee;
+  border-bottom: 1px solid #e9ddd5;
+}
+
+.logo {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 39px;
+  color: #292525;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.menu a {
+  font-size: 16px;
+  color: #292525;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: #b97878;
+}
+
+.menu a.akt {
+  font-weight: 600;
+  color: #b97878;
+}
+
+.bur {
+  display: none;
+  padding: 0;
+  background: none;
+  border: 0;
+  font-size: 24px;
+  color: #292525;
+  cursor: pointer;
+}
+
+.glav {
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  min-height: 797px;
+  padding: 64px 80px 48px;
+  scroll-margin-top: 103px;
+}
+
+.glav-l {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.glav-v {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.zag {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 64px;
+  line-height: 1.1;
+}
+
+.zag span {
+  display: block;
+}
+
+.zag span + span {
+  margin-top: 8px;
+}
+
+.rozov {
+  color: #b97878;
+}
+
+.opis {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.5;
+  color: #756b68;
+}
+
+.knop {
+  display: inline-block;
+  padding: 16px 32px;
+  background: #b97878;
+  border-radius: 4px;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.knop:hover {
+  opacity: 0.85;
+}
+
+.cifr {
+  display: flex;
+  gap: 48px;
+  padding-top: 32px;
+  border-top: 1px solid #e9ddd5;
+}
+
+.cif {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.chi {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 44px;
+}
+
+.podp {
+  margin: 0;
+  font-size: 14px;
+  line-height: 17px;
+  color: #756b68;
+}
+
+.glav-p {
+  width: 45.3%;
+  height: 560px;
+  align-self: flex-start;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.uslugi {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  min-height: 797px;
+  padding: 48px 80px 64px;
+  scroll-margin-top: 103px;
+}
+
+.verh {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.nazv {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 48px;
+  line-height: 58px;
+}
+
+.podz {
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.4;
+  color: #756b68;
+}
+
+.kartu {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 255.5px 255.5px;
+  gap: 24px;
+}
+
+.kart {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 32px;
+  background: #fff;
+  border: 1px solid #e9ddd5;
+  border-radius: 8px;
+}
+
+.kart-nom {
+  margin: 0;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 19px;
+  color: #b97878;
+}
+
+.kart-nazv {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 26px;
+  line-height: 31px;
+}
+
+.kart-tx {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #756b68;
+}
+
+.kart-ssl {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 18px;
+  color: #b97878;
+  text-decoration: none;
+}
+
+.kart-ssl:hover {
+  opacity: 0.7;
+}
+
+.port {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  min-height: 797px;
+  padding: 48px 80px;
+  scroll-margin-top: 103px;
+}
+
+.raboty {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 267.5px 267.5px;
+  gap: 32px;
+}
+
+.rab {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.rab-img {
+  width: 240px;
+  height: 180px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.rab-in {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rab-nazv {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 29px;
+}
+
+.rab-tx {
+  margin: 0;
+  font-size: 15px;
+  line-height: 18px;
+  color: #756b68;
+}
+
+.onas {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  min-height: 797px;
+  padding: 48px 80px;
+  scroll-margin-top: 103px;
+}
+
+.onas-b {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.onas-fo {
+  width: 46.8%;
+  height: 440px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.onas-tx {
+  width: 46.8%;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.onas-v {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.onas-zag {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 36px;
+}
+
+.onas-p {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #756b68;
+}
+
+.plus {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.pl {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pl-zag {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 24px;
+  color: #b97878;
+}
+
+.pl-tx {
+  margin: 0;
+  font-size: 16px;
+  line-height: 19px;
+  color: #756b68;
+}
+
+.kont {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  min-height: 797px;
+  padding: 48px 80px;
+  scroll-margin-top: 103px;
+}
+
+.kont-b {
+  display: flex;
+  justify-content: space-between;
+}
+
+.kont-bel {
+  box-sizing: border-box;
+  width: 46.8%;
+  height: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+  padding: 48px;
+  background: #fff;
+  border: 1px solid #e9ddd5;
+  border-radius: 8px;
+}
+
+.kont-gr {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.met {
+  margin: 0;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 17px;
+  text-transform: uppercase;
+  color: #b97878;
+}
+
+.zn {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 34px;
+}
+
+.kont-roz {
+  box-sizing: border-box;
+  width: 46.8%;
+  height: 440px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 48px;
+  background: #b97878;
+  border-radius: 8px;
+}
+
+.kont-roz-v {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: #fff;
+}
+
+.kont-zag {
+  margin: 0;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 48px;
+}
+
+.kont-tx {
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.5;
+  opacity: 0.9;
+}
+
+.knop-b {
+  background: #fff;
+  color: #292525;
+}
+
+@media (max-width: 1100px) {
+  .shapka,
+  .glav,
+  .uslugi,
+  .port,
+  .onas,
+  .kont {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .menu {
+    gap: 24px;
+  }
+
+  .zag {
+    font-size: 48px;
+  }
+
+  .opis {
+    font-size: 18px;
+  }
+
+  .glav-p {
+    height: 460px;
+  }
+
+  .kartu {
+    grid-template-rows: auto auto;
+  }
+
+  .raboty {
+    grid-template-rows: auto auto;
+    gap: 40px 24px;
+  }
+
+  .rab-img {
+    width: 170px;
+    height: 128px;
+  }
+
+  .kont-bel,
+  .kont-roz {
+    padding: 32px;
+  }
+
+  .zn {
+    font-size: 22px;
+    line-height: 28px;
+  }
+}
+
+@media (max-width: 800px) {
+  .pk {
+    display: none !important;
+  }
+
+  .mob {
+    display: block;
+  }
+
+  .shapka {
+    padding: 24px 25px 20px;
+  }
+
+  .logo {
+    font-family: 'Inter', sans-serif;
+    font-size: 22px;
+    line-height: 27px;
+  }
+
+  .bur {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 24px 25px;
+    background: #f8f3ee;
+    border-bottom: 1px solid #e9ddd5;
+  }
+
+  .menu.otk {
+    display: flex;
+  }
+
+  .nazv {
+    font-family: 'Inter', sans-serif;
+    font-size: 34px;
+    line-height: 48px;
+  }
+
+  .podz {
+    display: none;
+  }
+
+  .verh {
+    gap: 0;
+  }
+
+  .uslugi,
+  .port,
+  .onas,
+  .kont {
+    min-height: 0;
+    padding: 19px 25px 56px;
+    scroll-margin-top: 72px;
+  }
+
+  .glav {
+    flex-direction: column;
+    min-height: 0;
+    padding: 31px 25px 56px;
+    scroll-margin-top: 72px;
+  }
+
+  .glav-p {
+    order: -1;
+    width: 100%;
+    height: 413px;
+    align-self: stretch;
+  }
+
+  .glav-l {
+    width: 100%;
+    margin-top: 24px;
+  }
+
+  .glav-v {
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .zag-m {
+    margin: 0;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 45px;
+  }
+
+  .opis-m {
+    margin: 20px 0 0;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .knop {
+    box-sizing: border-box;
+    width: 100%;
+    margin-top: 41px;
+    padding: 0;
+    border-radius: 32px;
+    font-size: 13px;
+    line-height: 64px;
+    text-align: center;
+    text-transform: uppercase;
+    color: #292525;
+  }
+
+  .uslugi {
+    gap: 62px;
+  }
+
+  .kartu {
+    display: block;
+  }
+
+  .kart {
+    height: 124px;
+    flex-direction: row;
+    gap: 0;
+    padding: 10px 0 0;
+    background: none;
+    border: 0;
+    border-top: 1px solid #d6ccc5;
+    border-radius: 0;
+  }
+
+  .kart-nom {
+    width: 41px;
+    margin-top: 9px;
+    font-size: 11px;
+    line-height: 15px;
+    color: #292525;
+  }
+
+  .kart-nazv {
+    font-family: 'Inter', sans-serif;
+    font-size: 19px;
+    line-height: 27px;
+  }
+
+  .kart-tx,
+  .kart-ssl {
+    display: none;
+  }
+
+  .port {
+    gap: 66px;
+  }
+
+  .raboty {
+    display: block;
+  }
+
+  .rab {
+    display: block;
+    margin-bottom: 32px;
+  }
+
+  .rab-img {
+    display: block;
+    width: 100%;
+    height: 171px;
+    border-radius: 16px;
+  }
+
+  .rab-in {
+    margin-top: 14px;
+  }
+
+  .rab-nazv {
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 25px;
+  }
+
+  .rab-tx {
+    display: none;
+  }
+
+  .onas {
+    gap: 48px;
+  }
+
+  .onas-b {
+    display: block;
+  }
+
+  .onas-fo {
+    display: block;
+    width: 100%;
+    height: 289px;
+    border-radius: 16px;
+  }
+
+  .onas-m {
+    margin-top: 36px;
+  }
+
+  .onas-mz {
+    margin: 0;
+    font-weight: 700;
+    font-size: 21px;
+    line-height: 35px;
+  }
+
+  .onas-mp {
+    margin: 33px 0 0;
+    font-size: 12px;
+    line-height: 26px;
+  }
+
+  .onas-ms {
+    margin: 50px 0 0;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  .kont {
+    gap: 15px;
+  }
+
+  .kont-b {
+    display: block;
+  }
+
+  .kont-p {
+    margin: 0;
+    font-size: 13px;
+    line-height: 27px;
+  }
+
+  .forma {
+    margin-top: 18px;
+  }
+
+  .pole {
+    display: block;
+    margin-bottom: 54px;
+  }
+
+  .pole-n {
+    display: block;
+    font-weight: 700;
+    font-size: 11px;
+    line-height: 15px;
+  }
+
+  .pole input {
+    box-sizing: border-box;
+    display: block;
+    width: 100%;
+    height: 20px;
+    padding: 0;
+    background: none;
+    border: 0;
+    border-bottom: 1px solid #d6ccc5;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+    color: #292525;
+  }
+
+  .kont-in {
+    margin-top: 15px;
+  }
+
+  .kont-in p {
+    margin: 0 0 16px;
+    font-size: 13px;
+    line-height: 19px;
+  }
+
+  .knop-f {
+    margin-top: 39px;
+    border: 0;
+  }
+}
